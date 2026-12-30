@@ -54,8 +54,7 @@ demystifying-data-salaries-eda/
 │
 ├── Demystifying_Data_Salaries_Analysis.ipynb
 ├── README.md
-└── data/
-    └── ds_salaries.csv
+└── data(hugging face)
 ```
 
 ## Dataset
